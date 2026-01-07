@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YouTubeClone</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet"  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+    <header>
+        <header class="header">
+            <div class=" header-left">
+                <i class="fa-solid fa-align-justify menu-icon"></i>
+                <img src="youtube logo.png" alt="YouTube Logo" class="logo">
+            </div>
+            <div class="header-center">
+                 <input type="text" class="search-bar" placeholder="Pesquisar">
+                 <div class="icon-container">
+                 <i class="fa-solid fa-magnifying-glass search-icon"></i>
+                 </div>
+            </div>
+            <div class="header-right">
+                <i class="fa-solid fa-video camera-icon"></i>
+                <i class="fa-regular fa-bell bell-icon"></i>
+                <img src="user-avatar.jpg" alt="User Avatar" class="avatar-icon">
+    </header>
+
+    <div class="container-principal">
+
+        <main class="conteudo-video">
+            <section class="video-section">
+                <img src="video-thumb.png" alt="Video 1" class="video-thumbnail">
+                <h1 class="video-title">Bun (O Futuro do JavaScript) // Dicionário do Programador</h1>
+            </section>
+
+            <div class="video-actions-bar">
+                <div class="channel-data">
+                    <img src="channel-profile.jpg" alt="channel" class="channel-avatar">
+                        <div class="nome-canal">
+                            <h2 class="channel-name">Código Fonte TV</h2>
+                            <i class="fa-solid fa-circle-check verify-icon"></i>
+                            <span class="subscribers">750 mil inscritos</span>
+                        </div>
+                <div class="interaction-buttons">
+                    <button class="subscribe-button">Inscreva-se</button>
+                    <button class="like-button"><i class="fa-regular fa-thumbs-up"></i> 1,6K</button>
+                    <button class="dislike-button"><i class="fa-regular fa-thumbs-down"></i>Não gostei</button>
+                    <button class="share-button"><i class="fa-solid fa-share"></i>Compartilhar</button>
+                    <button class="download-button"><i class="fa-solid fa-download"></i>Dowload</button>        
+                </div>
+            </div>
+
+            <div class="video-descrição">
+                <h3 class="video-infos">11.366 visualizações. 5 de jan. de 2026 #javascript #bun #tyscript</h3>
+                <p class="video-description">O Bun é um runtime JavaScript moderno que combina runtime, gerenciamento de pacotes, 
+                bundler e test runner em uma única ferramenta, desenhada para ser muito mais rápida e eficiente que alternativas
+                tradicionais como Node.js e Deno. Ele usa o motor JavaScriptCore em vez do V8 e já vem com suporte nativo para 
+                TypeScript e ferramentas essenciais de desenvolvimento, o que simplifica o workflow de qualquer projeto JavaScript 
+                ou TypeScript.<br>Recentemente o Bun foi adquirido pela Anthropic para impulsionar o desenvolvimento do Claude 
+                Code e das ferramentas de codificação baseadas em IA, o que coloca esse runtime no centro das novas gerações de 
+                plataformas de desenvolvimento acelerado por inteligência artificial.</br></p>
+            </div>
+        </main>
+
+        <aside class="side-bar">
+            <div class="recomended-video-item">
+                <img src="recomendado-1.png" alt="recomended-1" class="thumbnail-lateral">
+                <div class="recomended-info">
+                    <h4 class="recomended-title">Runtime JavaScript Bun Agora é da Dona do Claude Code</h4>
+                    <p class="recomended-channel">Código Fonte TV</p>
+                    <p class="recomended-views">7,1 mil visualizações • Há 3 semanas</p>
+                </div>
+            </div>
+            <div class="recomended-video-item">
+                <img src="recomendado-2.png" alt="recomended-2" class="thumbnail-lateral">
+                <div class="recomended-info">
+                    <h4 class="recomended-title">Todas as Bibliotecas de Python Explicada em um Vídeo</h4>
+                    <p class="recomended-channel">Hashtag Programação</p>
+                    <p class="recomended-views">17 mil visualizações • Há 12 dias></p>
+                </div>
+            </div>
+            <div class="recomended-video-item">
+                <img src="recomendado-3.png" alt="recomended-3" class="thumbnail-lateral">
+                <div class="recomended-info">
+                    <h4 class="recomended-title">O Fim do Programador Python (E o que Fazer Para Sobreviver à IA)</h4>
+                    <p class="recomended-channel">Hashtag Programação</p>
+                    <p class="recomended-views">29 mil visualizações • Há 3 semanas</p>
+                </div>
+            </div>
+            <div class="recomended-video-item">
+                <img src="recomendado-4.png" alt="recomended-4" class="thumbnail-lateral">
+                <div class="recomended-info">
+                    <h4 class="recomended-title">Limpeza Automática de Planilhas com Python: Análise Exploratória
+                    Pronta em 10 Linhas</h4>
+                    <p class="recomended-channel">Hashtag Programação</p>
+                    <p class="recomended-views">4,4 mil visualizações • Há 4 meses</p>
+                </div>
+            </div>
+            <div class="recomended-video-item">                
+                <img src="recomendado-5.png" alt="recomended-5" class="thumbnail-lateral">
+                <div class="recomended-info">
+                    <h4 class="recomended-title">Executivos da Salesforce Admite Crise de Confiança na IA Generativa</h4>
+                    <p class="recomended-channel">Compilado do Código Fonte TV</p>
+                    <p class="recomended-views">5,5 mil visualizações • Há 3 dias</p>
+                </div>
+            </div>
+            <div class="recomended-video-item">
+                <img src="recomendado-6.png" alt="recomended-6" class="thumbnail-lateral">
+                <div class="recomended-info">
+                    <h4 class="recomended-title">BORAVÊ Como é um Data Center por Dentro?</h4>
+                    <p class="recomended-channel">Manual do Mundo</p>
+                    <p class="recomended-views">756 mil visualizações • Há 1 mês</p>
+                </div>
+            </div>
+            <div class="recomended-video-item">
+                <img src="recomendado-7.png" alt="recomended-7" class="thumbnail-lateral">
+                <div class="recomended-info-1">
+                    <h4 class="recomended-title">Front End Vai Acabar? O Início, o Fim e o Meio</h4>
+                    <p class="recomended-channel">Fê Fialho</p>
+                    <p class="recomended-views">9 mil visualizações • Há 7 meses</p>
+                </div>
+            </div>
+            <div class="recomended-video-item">
+                <img src="recomendado-8.png" alt="recomended-8" class="thumbnail-lateral">
+                <div class="recomended-info">
+                    <h4 class="recomended-title">Crie um Agente de IA para Governança e Segurança de Dados com Langfuse,
+                    Azure, Content Safety, MLflow</h4>
+                    <p class="recomended-channel">Digital Innovation One</p>
+                    <p class="recomended-views">742 visualizações • Há 3 semanas</p>
+                </div>
+            </div>
+            <div class="recomended-video-item">
+                <img src="recomendado-9.png" alt="recomended-9" class="thumbnail-lateral">
+                <div class="recomended-info">
+                    <h4 class="recomended-title">Supabase (O Firebase Opensource) // Dicionário do Programador</h4>
+                    <p class="recomended-channel">Código Fonte TV</p>
+                    <p class="recomended-views">25 mil visualizações • Há 2 semanas</p>
+                </div>
+            </div>
+        </aside>
+    </div>
+</body>
+</html>
