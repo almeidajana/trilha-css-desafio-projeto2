@@ -1,0 +1,1 @@
+Este repositório contempla os códigos e imagens utilizados para compor o Desafio de Projeto 2: Clonando o site YouTube, que faz  parte da Formação CSS Web Developer, oferecida pela plataforma de ensino DIO.
